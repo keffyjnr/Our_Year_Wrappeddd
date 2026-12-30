@@ -3,7 +3,7 @@
 A mobile-first, interactive year-in-review experience.
 
 ## Project structure
-- `index.html` — experience scenes and structure
+- `index.html` — experience scenes and struucture
 - `css/style.css` — visual styling and animations
 - `js/content.js` — memories, media paths, soundtrack, and letter text
 - `js/app.js` — scene navigation and slideshow behavior
