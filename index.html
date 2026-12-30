@@ -1,261 +1,118 @@
-<!DOCTYPE HTML>
-<!--
-	Verti by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Verti by HTML5 UP</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload homepage">
-		<div id="page-wrapper">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6e5eb">
+  <meta name="description" content="A little collection of memories from our year.">
+  <title>Our Year Wrapped</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/content.js" defer></script>
+  <script src="js/rose.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <main id="experience">
+    <section class="scene scene-active welcome-scene" id="welcome" aria-labelledby="welcome-title">
+      <div class="welcome-decoration" aria-hidden="true"><span>♡</span><span>✧</span><span>♡</span></div>
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+      <h1 id="welcome-title" class="script-heading">Hey, you<span class="pink-dot">.</span></h1>
+      <p class="intro-copy">Before this year comes to an end, there's something I'd like you to see.</p>
+      <button class="primary-button" id="start-button">Open your surprise <span aria-hidden="true">♡</span></button>
+      <p class="tiny-note">Made with care, just for this moment.</p>
+    </section>
 
-			<!-- Header -->
-				<div id="header-wrapper">
-					<header id="header" class="container">
+    <section class="scene question-scene" id="question" aria-labelledby="question-title" aria-hidden="true">
+      <div class="scene-card question-card">
+        <span class="card-heart" aria-hidden="true">♡</span>
+        <p class="eyebrow">A VERY IMPORTANT QUESTION</p>
+        <h2 id="question-title">Do you love me?</h2>
+        <p class="question-reaction" id="question-reaction" aria-live="polite">Think carefully… 😂</p>
+        <div class="answer-buttons">
+          <button class="primary-button yes-button" id="yes-button">YES, obviously ♡</button>
+          <button class="secondary-button no-button" id="no-button">No</button>
+        </div>
+      </div>
+    </section>
 
-						<!-- Logo -->
-							<div id="logo">
-								<h1><a href="index.html">Verti</a></h1>
-								<span>by HTML5 UP</span>
-							</div>
+    <section class="scene wrapped-scene" id="wrapped" aria-labelledby="wrapped-title" aria-hidden="true">
+      <p class="eyebrow">A LITTLE COLLECTION OF US</p>
+      <h2 id="wrapped-title" class="wrapped-title">Our Year<br><em>Wrapped</em></h2>
+      <p class="wrapped-year">2026 · THE MEMORIES EDITION</p>
+      <p class="intro-copy">Some moments deserve more than a place in the camera roll.</p>
+      <button class="primary-button" id="play-button">Play our year <span aria-hidden="true">▶</span></button>
+    </section>
 
-						<!-- Nav -->
-							<nav id="nav">
-								<ul>
-									<li class="current"><a href="index.html">Welcome</a></li>
-									<li>
-										<a href="#">Dropdown</a>
-										<ul>
-											<li><a href="#">Lorem ipsum dolor</a></li>
-											<li><a href="#">Magna phasellus</a></li>
-											<li>
-												<a href="#">Phasellus consequat</a>
-												<ul>
-													<li><a href="#">Lorem ipsum dolor</a></li>
-													<li><a href="#">Phasellus consequat</a></li>
-													<li><a href="#">Magna phasellus</a></li>
-													<li><a href="#">Etiam dolore nisl</a></li>
-												</ul>
-											</li>
-											<li><a href="#">Veroeros feugiat</a></li>
-										</ul>
-									</li>
-									<li><a href="left-sidebar.html">Left Sidebar</a></li>
-									<li><a href="right-sidebar.html">Right Sidebar</a></li>
-									<li><a href="no-sidebar.html">No Sidebar</a></li>
-								</ul>
-							</nav>
+    <section class="scene memory-scene" id="memories" aria-labelledby="memory-heading" aria-hidden="true">
+      <div class="memory-progress" aria-label="Memory progress"><span id="progress-fill"></span></div>
+      <div class="memory-content" id="memory-content">
+        <p class="eyebrow" id="memory-kicker">A MOMENT TO REMEMBER</p>
+        <h2 id="memory-heading" class="memory-text">Our story, one moment at a time.</h2>
+        <div class="media-frame" id="media-frame" hidden>
+          <img id="memory-image" alt="A memory together" hidden>
+          <video id="memory-video" controls playsinline preload="metadata" hidden></video>
+          <p class="media-caption" id="media-caption"></p>
+        </div>
+      </div>
+      <div class="playback-controls">
+        <button class="text-button" id="pause-button" aria-pressed="false">Pause</button>
+        <button class="text-button" id="skip-button">Skip <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
 
-					</header>
-				</div>
+    <section class="scene rose-scene" id="rose-scene" aria-labelledby="rose-heading" aria-hidden="true">
+      <p class="eyebrow">AND THEN, THERE WAS YOU</p>
+      <h2 id="rose-heading" class="rose-heading">A little reminder…</h2>
+      <div class="rose-stage">
+        <svg id="rose-art" viewBox="0 0 360 440" role="img" aria-label="An illustrated rose growing from a stem">
+          <defs>
+            <linearGradient id="stemGradient" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#557d58"/><stop offset="1" stop-color="#a5bd83"/></linearGradient>
+            <linearGradient id="petalGradient" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8c4d3"/><stop offset="1" stop-color="#bd5979"/></linearGradient>
+          </defs>
+          <path class="rose-stem" d="M180 405 C178 330 191 263 178 184 C174 155 181 129 190 111"/>
+          <path class="rose-leaf leaf-left" d="M180 300 C128 275 94 286 83 324 C125 337 157 326 180 300Z"/>
+          <path class="rose-leaf leaf-right" d="M184 245 C224 211 260 216 278 247 C248 278 212 276 184 245Z"/>
+          <path class="rose-leaf leaf-small" d="M179 350 C148 333 126 341 119 365 C145 378 166 369 179 350Z"/>
+          <g class="rose-bloom">
+            <path class="petal petal-back" d="M190 119 C139 103 133 55 166 42 C190 31 211 49 213 72 C237 37 276 59 263 92 C253 118 222 132 190 119Z"/>
+            <path class="petal petal-left" d="M190 112 C145 126 126 94 144 69 C157 51 181 59 194 81Z"/>
+            <path class="petal petal-right" d="M194 111 C221 69 255 77 256 103 C256 128 226 140 194 125Z"/>
+            <path class="petal petal-front" d="M166 108 C163 80 184 63 205 76 C228 90 222 119 199 132 C181 139 166 128 166 108Z"/>
+            <path class="petal petal-core" d="M184 105 C181 91 194 83 204 91 C214 100 207 114 196 117 C188 116 184 112 184 105Z"/>
+          </g>
+        </svg>
+      </div>
+      <p class="rose-caption" id="rose-caption">Some things are worth watching grow.</p>
+      <button class="primary-button" id="letter-button" hidden>There's something I want to say <span aria-hidden="true">♡</span></button>
+    </section>
 
-			<!-- Banner -->
-				<div id="banner-wrapper">
-					<div id="banner" class="box container">
-						<div class="row">
-							<div class="col-7 col-12-medium">
-								<h2>Hi. This is Verti.</h2>
-								<p>It's a free responsive site template by HTML5 UP</p>
-							</div>
-							<div class="col-5 col-12-medium">
-								<ul>
-									<li><a href="#" class="button large icon solid fa-arrow-circle-right">Ok let's go</a></li>
-									<li><a href="#" class="button alt large icon solid fa-question-circle">More info</a></li>
-								</ul>
-							</div>
-						</div>
-					</div>
-				</div>
+    <section class="scene letter-scene" id="letter" aria-labelledby="letter-heading" aria-hidden="true">
+      <div class="letter-paper">
+        <p class="eyebrow">A NOTE FROM ME TO YOU</p>
+        <h2 id="letter-heading" class="script-heading">For you<span class="pink-dot">.</span></h2>
+        <div class="letter-body" id="letter-body">Your appreciation message will go here. We'll add your own words when you're ready.</div>
+        <p class="letter-signoff" id="letter-signoff">With care, always.</p>
+      </div>
+      <button class="primary-button" id="finish-button">One last thing…</button>
+    </section>
 
-			<!-- Features -->
-				<div id="features-wrapper">
-					<div class="container">
-						<div class="row">
-							<div class="col-4 col-12-medium">
+    <section class="scene final-scene" id="final" aria-labelledby="final-heading" aria-hidden="true">
+      <div class="final-sparkle" aria-hidden="true">✧</div>
+      <p class="eyebrow">THE END OF THIS LITTLE RECAP</p>
+      <h2 id="final-heading" class="script-heading">To more memories<span class="pink-dot">.</span></h2>
+      <p class="intro-copy">Here's to the moments we've made and all the good ones still ahead.</p>
+      <button class="secondary-button" id="replay-button">Watch it again ↺</button>
+      <p class="tiny-note">A little collection of us · 2026</p>
+    </section>
+  </main>
 
-								<!-- Box -->
-									<section class="box feature">
-										<a href="#" class="image featured"><img src="images/pic01.jpg" alt="" /></a>
-										<div class="inner">
-											<header>
-												<h2>Put something here</h2>
-												<p>Maybe here as well I think</p>
-											</header>
-											<p>Phasellus quam turpis, feugiat sit amet in, hendrerit in lectus. Praesent sed semper amet bibendum tristique fringilla.</p>
-										</div>
-									</section>
-
-							</div>
-							<div class="col-4 col-12-medium">
-
-								<!-- Box -->
-									<section class="box feature">
-										<a href="#" class="image featured"><img src="images/pic02.jpg" alt="" /></a>
-										<div class="inner">
-											<header>
-												<h2>An interesting title</h2>
-												<p>This is also an interesting subtitle</p>
-											</header>
-											<p>Phasellus quam turpis, feugiat sit amet in, hendrerit in lectus. Praesent sed semper amet bibendum tristique fringilla.</p>
-										</div>
-									</section>
-
-							</div>
-							<div class="col-4 col-12-medium">
-
-								<!-- Box -->
-									<section class="box feature">
-										<a href="#" class="image featured"><img src="images/pic03.jpg" alt="" /></a>
-										<div class="inner">
-											<header>
-												<h2>Oh, and finally ...</h2>
-												<p>Here's another intriguing subtitle</p>
-											</header>
-											<p>Phasellus quam turpis, feugiat sit amet in, hendrerit in lectus. Praesent sed semper amet bibendum tristique fringilla.</p>
-										</div>
-									</section>
-
-							</div>
-						</div>
-					</div>
-				</div>
-
-			<!-- Main -->
-				<div id="main-wrapper">
-					<div class="container">
-						<div class="row gtr-200">
-							<div class="col-4 col-12-medium">
-
-								<!-- Sidebar -->
-									<div id="sidebar">
-										<section class="widget thumbnails">
-											<h3>Interesting stuff</h3>
-											<div class="grid">
-												<div class="row gtr-50">
-													<div class="col-6"><a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a></div>
-													<div class="col-6"><a href="#" class="image fit"><img src="images/pic05.jpg" alt="" /></a></div>
-													<div class="col-6"><a href="#" class="image fit"><img src="images/pic06.jpg" alt="" /></a></div>
-													<div class="col-6"><a href="#" class="image fit"><img src="images/pic07.jpg" alt="" /></a></div>
-												</div>
-											</div>
-											<a href="#" class="button icon fa-file-alt">More</a>
-										</section>
-									</div>
-
-							</div>
-							<div class="col-8 col-12-medium imp-medium">
-
-								<!-- Content -->
-									<div id="content">
-										<section class="last">
-											<h2>So what's this all about?</h2>
-											<p>This is <strong>Verti</strong>, a free and fully responsive HTML5 site template by <a href="http://html5up.net">HTML5 UP</a>.
-											Verti is released under the <a href="http://html5up.net/license">Creative Commons Attribution license</a>, so feel free to use it for any personal or commercial project you might have going on (just don't forget to credit us for the design!)</p>
-											<p>Phasellus quam turpis, feugiat sit amet ornare in, hendrerit in lectus. Praesent semper bibendum ipsum, et tristique augue fringilla eu. Vivamus id risus vel dolor auctor euismod quis eget mi. Etiam eu ante risus. Aliquam erat volutpat. Aliquam luctus mattis lectus sit amet phasellus quam turpis.</p>
-											<a href="#" class="button icon solid fa-arrow-circle-right">Continue Reading</a>
-										</section>
-									</div>
-
-							</div>
-						</div>
-					</div>
-				</div>
-
-			<!-- Footer -->
-				<div id="footer-wrapper">
-					<footer id="footer" class="container">
-						<div class="row">
-							<div class="col-3 col-6-medium col-12-small">
-
-								<!-- Links -->
-									<section class="widget links">
-										<h3>Random Stuff</h3>
-										<ul class="style2">
-											<li><a href="#">Etiam feugiat condimentum</a></li>
-											<li><a href="#">Aliquam imperdiet suscipit odio</a></li>
-											<li><a href="#">Sed porttitor cras in erat nec</a></li>
-											<li><a href="#">Felis varius pellentesque potenti</a></li>
-											<li><a href="#">Nullam scelerisque blandit leo</a></li>
-										</ul>
-									</section>
-
-							</div>
-							<div class="col-3 col-6-medium col-12-small">
-
-								<!-- Links -->
-									<section class="widget links">
-										<h3>Random Stuff</h3>
-										<ul class="style2">
-											<li><a href="#">Etiam feugiat condimentum</a></li>
-											<li><a href="#">Aliquam imperdiet suscipit odio</a></li>
-											<li><a href="#">Sed porttitor cras in erat nec</a></li>
-											<li><a href="#">Felis varius pellentesque potenti</a></li>
-											<li><a href="#">Nullam scelerisque blandit leo</a></li>
-										</ul>
-									</section>
-
-							</div>
-							<div class="col-3 col-6-medium col-12-small">
-
-								<!-- Links -->
-									<section class="widget links">
-										<h3>Random Stuff</h3>
-										<ul class="style2">
-											<li><a href="#">Etiam feugiat condimentum</a></li>
-											<li><a href="#">Aliquam imperdiet suscipit odio</a></li>
-											<li><a href="#">Sed porttitor cras in erat nec</a></li>
-											<li><a href="#">Felis varius pellentesque potenti</a></li>
-											<li><a href="#">Nullam scelerisque blandit leo</a></li>
-										</ul>
-									</section>
-
-							</div>
-							<div class="col-3 col-6-medium col-12-small">
-
-								<!-- Contact -->
-									<section class="widget contact last">
-										<h3>Contact Us</h3>
-										<ul>
-											<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-											<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-											<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-											<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-											<li><a href="#" class="icon brands fa-pinterest"><span class="label">Pinterest</span></a></li>
-										</ul>
-										<p>1234 Fictional Road<br />
-										Nashville, TN 00000<br />
-										(800) 555-0000</p>
-									</section>
-
-							</div>
-						</div>
-						<div class="row">
-							<div class="col-12">
-								<div id="copyright">
-									<ul class="menu">
-										<li>&copy; Untitled. All rights reserved</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-									</ul>
-								</div>
-							</div>
-						</div>
-					</footer>
-				</div>
-
-			</div>
-
-		<!-- Scripts -->
-
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.dropotron.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+  <audio id="background-music" preload="none" loop></audio>
+  <div class="music-status" id="music-status" aria-live="polite">♫ Music ready when you are</div>
+  <noscript><p class="noscript">Please enable JavaScript to enjoy this experience.</p></noscript>
+</body>
 </html>
